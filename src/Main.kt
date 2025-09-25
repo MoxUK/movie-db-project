@@ -1,4 +1,3 @@
-package moviedb
 import moviedb.service.MovieDatabase
 import moviedb.service.impl.MovieDatabaseImpl
 import moviedb.entities.Movie
